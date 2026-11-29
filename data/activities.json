@@ -35002,10 +35002,12 @@
   "hrTimeInZone_4": 0.0,
   "hrTimeInZone_5": 0.0,
   "maxHR": 127.0,
+  "moderateIntensityMinutes": 31,
   "movingDuration": 2549.299072265625,
   "parentTypeId": 29,
   "startTimeGMT": "2026-11-28 12:03:19",
   "startTimeLocal": "2026-11-28 13:03:19",
-  "typeKey": "strength_training"
+  "typeKey": "strength_training",
+  "vigorousIntensityMinutes": 1
  }
 ]
