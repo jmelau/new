@@ -35109,5 +35109,30 @@
   "startTimeLocal": "2026-12-02 17:51:35",
   "typeKey": "mixed_martial_arts",
   "vigorousIntensityMinutes": 15
+ },
+ {
+  "activityId": 25282989448,
+  "activityName": "Larvik Running",
+  "activityTrainingLoad": 14.070571899414062,
+  "aerobicTrainingEffect": 1.600000023841858,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 114.0,
+  "calories": 181.0,
+  "distance": 2016.6199951171875,
+  "duration": 1168.1719970703125,
+  "elapsedDuration": 1168.1719970703125,
+  "hrTimeInZone_1": 1060.001,
+  "hrTimeInZone_2": 0.0,
+  "hrTimeInZone_3": 0.0,
+  "hrTimeInZone_4": 0.0,
+  "hrTimeInZone_5": 0.0,
+  "maxHR": 122.0,
+  "moderateIntensityMinutes": 11,
+  "movingDuration": 1168.1719970703125,
+  "parentTypeId": 17,
+  "startTimeGMT": "2026-12-03 15:43:06",
+  "startTimeLocal": "2026-12-03 16:43:06",
+  "typeKey": "running",
+  "vigorousIntensityMinutes": 5
  }
 ]
