@@ -35134,5 +35134,30 @@
   "startTimeLocal": "2026-12-03 16:43:06",
   "typeKey": "running",
   "vigorousIntensityMinutes": 5
+ },
+ {
+  "activityId": 25296098562,
+  "activityName": "Larvik Running",
+  "activityTrainingLoad": 18.9248046875,
+  "aerobicTrainingEffect": 2.0,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 115.0,
+  "calories": 200.0,
+  "distance": 2110.340087890625,
+  "duration": 1175.4150390625,
+  "elapsedDuration": 1175.4150390625,
+  "hrTimeInZone_1": 1080.504,
+  "hrTimeInZone_2": 0.0,
+  "hrTimeInZone_3": 0.0,
+  "hrTimeInZone_4": 0.0,
+  "hrTimeInZone_5": 0.0,
+  "maxHR": 125.0,
+  "moderateIntensityMinutes": 6,
+  "movingDuration": 1130.0,
+  "parentTypeId": 17,
+  "startTimeGMT": "2026-12-04 17:12:07",
+  "startTimeLocal": "2026-12-04 18:12:07",
+  "typeKey": "running",
+  "vigorousIntensityMinutes": 10
  }
 ]
