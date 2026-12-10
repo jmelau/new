@@ -35257,5 +35257,30 @@
   "startTimeLocal": "2026-12-08 10:31:32",
   "typeKey": "running",
   "vigorousIntensityMinutes": 15
+ },
+ {
+  "activityId": 25343997904,
+  "activityName": "Oslo Walking",
+  "activityTrainingLoad": 5.9120941162109375,
+  "aerobicTrainingEffect": 0.6000000238418579,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 88.0,
+  "calories": 330.0,
+  "distance": 3488.219970703125,
+  "duration": 3658.00390625,
+  "elapsedDuration": 4625.77880859375,
+  "hrTimeInZone_1": 635.006,
+  "hrTimeInZone_2": 23.999,
+  "hrTimeInZone_3": 0.0,
+  "hrTimeInZone_4": 0.0,
+  "hrTimeInZone_5": 0.0,
+  "maxHR": 120.0,
+  "moderateIntensityMinutes": 38,
+  "movingDuration": 3179.0,
+  "parentTypeId": 17,
+  "startTimeGMT": "2026-12-09 15:26:08",
+  "startTimeLocal": "2026-12-09 16:26:08",
+  "typeKey": "walking",
+  "vigorousIntensityMinutes": 0
  }
 ]
