@@ -35405,5 +35405,30 @@
   "startTimeLocal": "2026-12-14 17:47:47",
   "typeKey": "mixed_martial_arts",
   "vigorousIntensityMinutes": 17
+ },
+ {
+  "activityId": 25421550023,
+  "activityName": "Brazilian Jiu Jitsu",
+  "activityTrainingLoad": 83.26303100585938,
+  "aerobicTrainingEffect": 3.5,
+  "anaerobicTrainingEffect": 0.800000011920929,
+  "averageHR": 116.0,
+  "calories": 780.0,
+  "distance": 0.0,
+  "duration": 5720.615234375,
+  "elapsedDuration": 5720.615234375,
+  "hrTimeInZone_1": 1764.615,
+  "hrTimeInZone_2": 914.993,
+  "hrTimeInZone_3": 619.721,
+  "hrTimeInZone_4": 801.815,
+  "hrTimeInZone_5": 54.815,
+  "maxHR": 160.0,
+  "moderateIntensityMinutes": 26,
+  "movingDuration": 0.0,
+  "parentTypeId": 4,
+  "startTimeGMT": "2026-12-16 16:56:32",
+  "startTimeLocal": "2026-12-16 17:56:32",
+  "typeKey": "mixed_martial_arts",
+  "vigorousIntensityMinutes": 31
  }
 ]
