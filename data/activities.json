@@ -35473,12 +35473,12 @@
   "hrTimeInZone_4": 0.0,
   "hrTimeInZone_5": 0.0,
   "maxHR": 133.0,
-  "moderateIntensityMinutes": 4,
+  "moderateIntensityMinutes": 20,
   "movingDuration": 0.0,
   "parentTypeId": 2,
   "startTimeGMT": "2026-12-21 17:53:15",
   "startTimeLocal": "2026-12-21 18:53:15",
   "typeKey": "indoor_cycling",
-  "vigorousIntensityMinutes": 0
+  "vigorousIntensityMinutes": 6
  }
 ]
