@@ -35455,5 +35455,30 @@
   "startTimeLocal": "2026-12-20 12:47:03",
   "typeKey": "strength_training",
   "vigorousIntensityMinutes": 0
+ },
+ {
+  "activityId": 25465571825,
+  "activityName": "Indoor Cycling",
+  "activityTrainingLoad": 19.624252319335938,
+  "aerobicTrainingEffect": 2.0999999046325684,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 102.0,
+  "calories": 257.0,
+  "distance": 0.0,
+  "duration": 2457.22412109375,
+  "elapsedDuration": 2457.22412109375,
+  "hrTimeInZone_1": 1140.014,
+  "hrTimeInZone_2": 324.001,
+  "hrTimeInZone_3": 77.0,
+  "hrTimeInZone_4": 0.0,
+  "hrTimeInZone_5": 0.0,
+  "maxHR": 133.0,
+  "moderateIntensityMinutes": 4,
+  "movingDuration": 0.0,
+  "parentTypeId": 2,
+  "startTimeGMT": "2026-12-21 17:53:15",
+  "startTimeLocal": "2026-12-21 18:53:15",
+  "typeKey": "indoor_cycling",
+  "vigorousIntensityMinutes": 0
  }
 ]
