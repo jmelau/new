@@ -35505,5 +35505,30 @@
   "startTimeLocal": "2026-12-26 14:47:18",
   "typeKey": "strength_training",
   "vigorousIntensityMinutes": 0
+ },
+ {
+  "activityId": 25546543479,
+  "activityName": "Strength",
+  "activityTrainingLoad": 3.5962677001953125,
+  "aerobicTrainingEffect": 0.4000000059604645,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 83.0,
+  "calories": 257.0,
+  "distance": 0.0,
+  "duration": 3458.4609375,
+  "elapsedDuration": 3458.4609375,
+  "hrTimeInZone_1": 587.774,
+  "hrTimeInZone_2": 0.0,
+  "hrTimeInZone_3": 0.0,
+  "hrTimeInZone_4": 0.0,
+  "hrTimeInZone_5": 0.0,
+  "maxHR": 111.0,
+  "moderateIntensityMinutes": 13,
+  "movingDuration": 3458.4609375,
+  "parentTypeId": 29,
+  "startTimeGMT": "2026-12-29 15:58:53",
+  "startTimeLocal": "2026-12-29 16:58:53",
+  "typeKey": "strength_training",
+  "vigorousIntensityMinutes": 0
  }
 ]
