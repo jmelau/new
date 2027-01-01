@@ -35555,5 +35555,28 @@
   "startTimeLocal": "2026-12-30 13:08:42",
   "typeKey": "mixed_martial_arts",
   "vigorousIntensityMinutes": 23
+ },
+ {
+  "activityId": 25579067705,
+  "activityName": "Strength",
+  "activityTrainingLoad": 17.701644897460938,
+  "aerobicTrainingEffect": 1.100000023841858,
+  "anaerobicTrainingEffect": 1.2000000476837158,
+  "averageHR": 93.0,
+  "calories": 405.0,
+  "distance": 0.0,
+  "duration": 4324.52490234375,
+  "elapsedDuration": 4324.52490234375,
+  "hrTimeInZone_1": 1583.009,
+  "hrTimeInZone_2": 102.012,
+  "hrTimeInZone_3": 16.999,
+  "hrTimeInZone_4": 8.002,
+  "hrTimeInZone_5": 0.0,
+  "maxHR": 140.0,
+  "movingDuration": 4324.52490234375,
+  "parentTypeId": 29,
+  "startTimeGMT": "2027-01-01 16:05:06",
+  "startTimeLocal": "2027-01-01 17:05:06",
+  "typeKey": "strength_training"
  }
 ]
